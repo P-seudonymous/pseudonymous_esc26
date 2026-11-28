@@ -4,6 +4,7 @@ Qualification reports and black-box solutions to all seven final-round challenge
 
 **Team:** Aryan Saraf (Manipal Institute of Technology), S. G. Shoaib Ahamed (IIT Bombay)  
 **Advisor:** Dr. Sayandeep Saha (IIT Bombay)
+
 **Region**: India
 
 ## Reports
