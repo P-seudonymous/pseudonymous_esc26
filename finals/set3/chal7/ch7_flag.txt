@@ -1,0 +1,2 @@
+[StateMachine] UNGUARDED -> UNLOCKED
+{"event":"escape","ok":true,"flag":"esc_2026{Challenge_7_WiFi_MotionDetection_4ce2942c}"}

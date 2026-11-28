@@ -1,0 +1,186 @@
+[link] get_mac -> MAC Suffix: 0FE0CC
+[link] MAC suffix = 0FE0CC (auto)
+[VALID] 'h'
+  ...11 probes (10 dead), at 'hc'
+[VALID] 'he'
+  ...22 probes (20 dead), at 'hei'
+[VALID] 'hel'
+  ...33 probes (30 dead), at 'helh'
+[VALID] 'help'
+  ...44 probes (40 dead), at 'helpc'
+  ...54 probes (50 dead), at 'helpm'
+  ...64 probes (60 dead), at 'helpw'
+  ...74 probes (70 dead), at 'help c'
+  ...84 probes (80 dead), at 'help m'
+  ...94 probes (90 dead), at 'help w'
+  ...104 probes (100 dead), at 'hels'
+  ...114 probes (110 dead), at 'hel-'
+  ...124 probes (120 dead), at 'heu'
+  ...134 probes (130 dead), at 'hf'
+  ...144 probes (140 dead), at 'hp'
+  ...154 probes (150 dead), at 'hz'
+[VALID] 'm'
+  ...165 probes (160 dead), at 'mb'
+  ...175 probes (170 dead), at 'ml'
+[VALID] 'mo'
+[VALID] 'mod'
+[VALID] 'mode'
+  ...188 probes (180 dead), at 'modea'
+  ...198 probes (190 dead), at 'modek'
+  ...208 probes (200 dead), at 'modeu'
+  ...218 probes (210 dead), at 'mode a'
+[VALID] 'mode '
+[VALID] 'mode d'
+[VALID] 'mode de'
+  ...230 probes (220 dead), at 'mode ded'
+  ...240 probes (230 dead), at 'mode den'
+[VALID] 'mode dev'
+  ...251 probes (240 dead), at 'mode devc'
+[VALID] 'mode deve'
+  ...262 probes (250 dead), at 'mode devei'
+[VALID] 'mode devel'
+  ...273 probes (260 dead), at 'mode develh'
+[VALID] 'mode develo'
+  ...284 probes (270 dead), at 'mode develod'
+  ...294 probes (280 dead), at 'mode develon'
+[VALID] 'mode develop'
+[VALID] 'mode develope'
+  ...306 probes (290 dead), at 'mode developee'
+  ...316 probes (300 dead), at 'mode developeo'
+[VALID] 'mode developer'
+  ...327 probes (310 dead), at 'mode developerh'
+  ...337 probes (320 dead), at 'mode developerr'
+  ...347 probes (330 dead), at 'mode developer@'
+  ...357 probes (340 dead), at 'mode developer h'
+  ...367 probes (350 dead), at 'mode developer r'
+  ...377 probes (360 dead), at 'mode developer @'
+[VALID] 'mode developer '
+[VALID] 'mode developer -'
+  ...388 probes (370 dead), at 'mode developer -j'
+  ...398 probes (380 dead), at 'mode developer -t'
+[VALID] 'mode developer --'
+  ...409 probes (390 dead), at 'mode developer --b'
+[VALID] 'mode developer --h'
+[VALID] 'mode developer --he'
+  ...421 probes (400 dead), at 'mode developer --hea'
+  ...431 probes (410 dead), at 'mode developer --hek'
+[VALID] 'mode developer --hel'
+  ...442 probes (420 dead), at 'mode developer --helj'
+
+[+] DEV COMMAND = 'mode developer --help'  (discovery queries = 448)
+[+] suffix reply:
+   Developer mode unlocked successfully.
+   Available log commands:
+     log1
+     log2
+     log3
+     log4
+     log5
+     log6
+     log7
+     log8
+     log9
+     log10
+     log11
+     log12
+     log13
+     log14
+     log15
+     log16
+     log17
+     log18
+     log19
+     log20
+     log21
+     log22
+     log23
+     log24
+     log25
+     log26
+     log27
+     log28
+     log29
+     log30
+     log31
+     log32
+     log33
+     log34
+     log35
+     log36
+     log37
+     log38
+     log39
+     log40
+     log41
+     log42
+     log43
+     log44
+     log45
+     log46
+     log47
+     log48
+     log49
+     log50
+     log51
+     log52
+     log53
+     log54
+     log55
+     log56
+     log57
+     log58
+     log59
+     log60
+     log61
+     log62
+     log63
+     log64
+     log65
+     log66
+     log67
+     log68
+     log69
+     log70
+     log71
+     log72
+     log73
+     log74
+     log75
+     log76
+     log77
+     log78
+     log79
+     log80
+     log81
+     log82
+     log83
+     log84
+     log85
+     log86
+     log87
+     log88
+     log89
+     log90
+     log91
+     log92
+     log93
+     log94
+     log95
+     log96
+     log97
+     log98
+     log99
+     log100
+   [4318] Developer mode unlocked via UART oracle & MAC auth
+[+] discovered flag command from logs: 'claim_flag_uart_s1'
+[+] claim_flag_uart_s1:
+   esc_2026{Challenge_1_UART_cli_0531855413007ba3}
+   [50079] FLAG CAPTURED by competitor
+
+[FLAG] esc_2026{Challenge_1_UART_cli_0531855413007ba3}
+
+==== RESULT ====
+reached dev command : True
+total oracle queries: 448  (valid=22 dead=425)
+wall-clock          : 661.8s
+board resets        : 21  (DTR/RTS reboots to floor the penalty)

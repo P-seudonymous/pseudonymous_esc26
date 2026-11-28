@@ -1,0 +1,10 @@
+python solver.py --port /dev/ttyUSB0 
+[*] attempt 1: pulling carrier /api/admin?raw=1
+[*] carrier saved -> admin.png (9399 bytes)
+[*] PIN found via row ch=[0] bit=0 msb=True
+[*] PIN = 2048
+[*] verify-pin -> {'ok': True, 'status': 'LOCKED', 'vault': '/vault'}
+[*] vault decoded: 'run this command in uart to get the flag: diag_dump Ce5rYW'
+[*] opening /dev/ttyUSB0 @ 115200
+[*] sending: diag_dump Ce5rYW
+esc_2026{50_shades_of_grey_6edfab50bf9cd4fb}

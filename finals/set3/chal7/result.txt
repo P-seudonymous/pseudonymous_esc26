@@ -1,0 +1,25 @@
+[+] found 24:4C:AB:0F:E0:CE
+[+] BLE connected; opening UART
+---- UART banner ----
+
+MESSAGE char
+{"message":"If you are reading this, I didn't make it. As you see, they left these BLE services unprotected, but the exit is never left unguarded! Don't worry, I left something for you even though I am not here. I was trying to find a moment where the exit is totally unguarded, but I failed. Analyze the Wi-Fi subcarrier signal variance over time. I hope you make it out!"}
+TELEMETRY char
+{"log_id":30,"drive_url":"https://drive.google.com/drive/folders/1hDcAnyGrbPCVt5zssnUBbFR-d9BFzHjA","aes_key_hex":"33d61634edf43e6e3a60391f112a9ed519a06c1fae6e15b4ac6b18b83cb762be"}
+status
+{"event":"status","state":"UNLOCKED","datetime_utc":"2026-01-01 07:48:58"}
+
+get_mac
+{"event":"mac","mac":"24:4C:AB:0F:E0:CC"}
+
+[window] escape epoch : 1767253695   (2026-01-01 07:48:15 UTC)
+[window] min variance : 0.003809
+
+[+] target epoch: 1767253695
+
+[try 1] clock<-1767253695 (LE8)
+   status: {"event":"status","state":"UNLOCKED","datetime_utc":"2026-01-01 07:48:18"}
+   escape: {"event":"escape","ok":true,"flag":"esc_2026{Challenge_7_WiFi_MotionDetection_4ce2942c}"}
+
+########## FLAG ##########
+{"event":"escape","ok":true,"flag":"esc_2026{Challenge_7_WiFi_MotionDetection_4ce2942c}"}

